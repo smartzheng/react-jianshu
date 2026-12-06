@@ -5,12 +5,12 @@
   "dependencies": {
     "antd": "^3.20.3",
     "axios": "^0.19.0",
-    "immutable": "^4.0.0-rc.12",
+    "immutable": "^4.3.9",
     "react": "^16.8.4",
     "react-dom": "^16.8.4",
     "react-loadable": "^5.5.0",
     "react-redux": "^7.1.0",
-    "react-scripts": "2.1.8",
+    "react-scripts": "5.0.1",
     "react-transition-group": "^4.2.1",
     "redux": "^4.0.4",
     "redux-immutable": "^4.0.0",
@@ -26,13 +26,50 @@
   "eslintConfig": {
     "extends": "react-app"
   },
-  "browserslist": [
-    ">0.2%",
-    "not dead",
-    "not ie <= 11",
-    "not op_mini all"
-  ],
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not ie <= 11",
+      "not op_mini all"
+    ],
+    "development": [
+      ">0.2%",
+      "not dead",
+      "not ie <= 11",
+      "not op_mini all"
+    ]
+  },
   "devDependencies": {
     "react-router-dom": "^5.0.1"
+  },
+  "overrides": {
+    "react-scripts": {
+      "@svgr/webpack": "6.5.1"
+    },
+    "webpack-dev-server": {
+      "http-proxy-middleware": "^2.0.12"
+    },
+    "selfsigned": {
+      "node-forge": "^1.4.1"
+    },
+    "draft-js": {
+      "immutable": "^3.8.4"
+    },
+    "rc-editor-core": {
+      "immutable": "^3.8.4"
+    },
+    "rc-editor-mention": {
+      "immutable": "^3.8.4"
+    }
+  },
+  "resolutions": {
+    "react-scripts/@svgr/webpack": "6.5.1",
+    "**/webpack-dev-server/http-proxy-middleware": "^2.0.12",
+    "**/selfsigned/node-forge": "^1.4.1",
+    "**/draft-js/immutable": "^3.8.4",
+    "**/rc-editor-core/immutable": "^3.8.4",
+    "**/rc-editor-mention/immutable": "^3.8.4",
+    "**/browserslist": "^4.28.7"
   }
 }
