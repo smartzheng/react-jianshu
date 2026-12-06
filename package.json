@@ -4,7 +4,7 @@
   "private": true,
   "dependencies": {
     "antd": "^3.20.3",
-    "axios": "^0.19.0",
+    "axios": "^0.32.0",
     "immutable": "^4.3.9",
     "react": "^16.8.4",
     "react-dom": "^16.8.4",
@@ -61,7 +61,8 @@
     },
     "rc-editor-mention": {
       "immutable": "^3.8.4"
-    }
+    },
+    "websocket-driver": "~0.8.3"
   },
   "resolutions": {
     "react-scripts/@svgr/webpack": "6.5.1",
@@ -70,6 +71,7 @@
     "**/draft-js/immutable": "^3.8.4",
     "**/rc-editor-core/immutable": "^3.8.4",
     "**/rc-editor-mention/immutable": "^3.8.4",
-    "**/browserslist": "^4.28.7"
+    "**/browserslist": "^4.28.7",
+    "**/sockjs/websocket-driver": "~0.8.3"
   }
 }
